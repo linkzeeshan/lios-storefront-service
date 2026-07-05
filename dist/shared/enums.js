@@ -1,0 +1,10 @@
+export const vendorTiers = ['basic', 'pro', 'brand'];
+export const vendorStatuses = ['draft', 'pending_review', 'active', 'suspended', 'rejected'];
+export const productCategories = ['physical_goods', 'digital_products', 'courses', 'live_sessions', 'community_room_passes', 'calendar_events'];
+export const productStatuses = ['draft', 'pending_moderation', 'active', 'rejected', 'archived'];
+export const orderStatuses = ['pending_payment', 'paid', 'fulfilled', 'completed', 'refunded', 'cancelled'];
+export const fulfillmentStatuses = ['not_required', 'pending', 'digital_delivered', 'shipped', 'completed'];
+export const announcementStatuses = ['draft', 'scheduled', 'published', 'blocked'];
+export const eventStatuses = ['draft', 'published', 'cancelled', 'completed'];
+export const roomAccessTypes = ['open', 'followers_only', 'invite_only'];
+export const roomMemberRoles = ['lios_admin', 'hr_super_admin', 'employee_admin', 'member'];
